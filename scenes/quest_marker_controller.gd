@@ -1,0 +1,26 @@
+extends Node2D
+
+
+func _input(event):
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			var qmarker = ray_cast_check_for_marker()
+			if qmarker != null:
+				$"../CanvasLayer/questUI".show()
+				$"../CanvasLayer/questUI".set_quest_name(qmarker.quest_name)
+				$"../CanvasLayer/questUI".set_quest_description(qmarker.quest_description)
+
+func ray_cast_check_for_marker():
+	var space_state = get_world_2d().direct_space_state
+	var parameters = PhysicsPointQueryParameters2D.new()
+	parameters.position = get_global_mouse_position()
+	parameters.collide_with_areas = true
+	parameters.collision_mask = 1
+	var results = space_state.intersect_point(parameters)
+	if results.size() > 0:
+		return results[0].collider.get_parent()
+	return null
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.

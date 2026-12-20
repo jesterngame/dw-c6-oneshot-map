@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://04nheee7inpc"]
+
+[ext_resource type="Script" uid="uid://2oxx37yeu244" path="res://scenes/quest_ui.gd" id="1_0xxtl"]
+[ext_resource type="Texture2D" uid="uid://5e4ogf4rrlot" path="res://assets/support_menu_side.png" id="2_gnyia"]
+[ext_resource type="Texture2D" uid="uid://cggb1yiiqpe3g" path="res://assets/quest_investigate_2.png" id="3_iy8ju"]
+[ext_resource type="Texture2D" uid="uid://1vn60cwi4s5l" path="res://assets/exitbutton_clicked.png" id="3_m644j"]
+[ext_resource type="Texture2D" uid="uid://cl0pu3niq4pgb" path="res://assets/tag-combat.png" id="4_3uyug"]
+[ext_resource type="Texture2D" uid="uid://c5t6m4qjpx7vk" path="res://assets/exitbutton_normal.png" id="4_n5iq7"]
+[ext_resource type="Texture2D" uid="uid://bg5eowh5w0ah4" path="res://assets/tag-rp.png" id="5_c8od6"]
+[ext_resource type="Texture2D" uid="uid://q5f6k1mrq2ke" path="res://assets/tag-skill.png" id="6_csepl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iy8ju"]
+content_margin_left = 10.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+
+[node name="Control" type="Control" unique_id=1473609642]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_0xxtl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=478056689]
+layout_mode = 0
+offset_left = 1.0
+offset_right = 391.0
+offset_bottom = 653.0
+color = Color(0, 0, 0, 0.3372549)
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1323132713]
+position = Vector2(193.5, 326.53125)
+scale = Vector2(0.6046875, 0.6046875)
+texture = ExtResource("2_gnyia")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=240252522]
+custom_minimum_size = Vector2(200, 350)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -319.0
+offset_right = 379.0
+offset_bottom = 329.0
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=458451026]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="QuestTexture" type="TextureRect" parent="VBoxContainer/HBoxContainer" unique_id=1000881419]
+custom_maximum_size = Vector2(50, -1)
+layout_mode = 2
+texture = ExtResource("3_iy8ju")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="QuestName" type="RichTextLabel" parent="VBoxContainer/HBoxContainer" unique_id=2045364980]
+custom_minimum_size = Vector2(300, 0)
+custom_maximum_size = Vector2(-1, 50)
+propagate_maximum_size = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 30
+text = "Quest Name"
+scroll_active = false
+
+[node name="HBoxATags" type="HBoxContainer" parent="VBoxContainer" unique_id=1049547280]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxATags" unique_id=317182192]
+layout_mode = 2
+
+[node name="CombatTag" type="TextureRect" parent="VBoxContainer/HBoxATags" unique_id=295224734]
+custom_maximum_size = Vector2(68, 19)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("4_3uyug")
+
+[node name="RPTag" type="TextureRect" parent="VBoxContainer/HBoxATags" unique_id=1707828608]
+custom_maximum_size = Vector2(68, 19)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("5_c8od6")
+
+[node name="Skill Tag" type="TextureRect" parent="VBoxContainer/HBoxATags" unique_id=675974167]
+custom_maximum_size = Vector2(68, 19)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("6_csepl")
+
+[node name="HBoxTags" type="HBoxContainer" parent="VBoxContainer" unique_id=742856029]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="LabelTimeframe" type="Label" parent="VBoxContainer/HBoxTags" unique_id=959564704]
+layout_mode = 2
+text = "  Timeframe:"
+
+[node name="LabelTime" type="Label" parent="VBoxContainer/HBoxTags" unique_id=2093131591]
+layout_mode = 2
+text = "??????"
+
+[node name="QuestDescription" type="RichTextLabel" parent="VBoxContainer" unique_id=55319637]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_iy8ju")
+text = "Pirates are capturing ships passing along the edge of the Hon further disrupting trade. They are under the banner of a new Dragon warlord called \"The Azure Tsunami\". The Ox clan navy are planning an assault on one of their flagships and are requesting help from all those who can handle themselves on the open sea."
+
+[node name="Reward" type="Label" parent="VBoxContainer" unique_id=1021711385]
+custom_maximum_size = Vector2(-1, 30)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "  Rewards
+"
+
+[node name="QuestReward" type="RichTextLabel" parent="VBoxContainer" unique_id=425190733]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_iy8ju")
+text = "Money"
+
+[node name="Button" type="TextureButton" parent="." unique_id=1929411840]
+layout_mode = 0
+offset_left = 341.0
+offset_top = 1.0
+offset_right = 379.0
+offset_bottom = 39.0
+size_flags_horizontal = 8
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("3_m644j")
+texture_pressed = ExtResource("3_m644j")
+texture_hover = ExtResource("4_n5iq7")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

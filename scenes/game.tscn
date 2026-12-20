@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://dt4cle0s8uvp0"]
+
+[ext_resource type="Texture2D" uid="uid://ccwg3m2sho6v" path="res://assets/Fire emblem The Divine Winds map - regions empty.png" id="1_uwrxv"]
+[ext_resource type="Script" uid="uid://mrhf0hd3ceop" path="res://scripts/camera.gd" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://bpvn4jvgj1whv" path="res://scenes/quest_marker.tscn" id="3_lnu2h"]
+[ext_resource type="Script" uid="uid://f2do8g2wwu0v" path="res://scripts/cl_ui_script.gd" id="4_iywne"]
+[ext_resource type="PackedScene" uid="uid://04nheee7inpc" path="res://scenes/quest_ui.tscn" id="4_lbhrr"]
+[ext_resource type="Texture2D" uid="uid://cggb1yiiqpe3g" path="res://assets/quest_investigate_2.png" id="5_u5sy4"]
+[ext_resource type="Texture2D" uid="uid://dx6xjwwtc6yrt" path="res://assets/quest_combat_2.png" id="6_gee14"]
+[ext_resource type="Script" uid="uid://basggvgpwc8qx" path="res://scenes/quest_marker_controller_2.gd" id="7_0tnpc"]
+[ext_resource type="Texture2D" uid="uid://b6y2axcafs0oj" path="res://assets/quest_rp_2.png" id="7_vtaks"]
+[ext_resource type="Texture2D" uid="uid://cdu7wr7pyneut" path="res://assets/infobutton_clicked.png" id="9_dinhu"]
+[ext_resource type="Texture2D" uid="uid://barcdiwkxu521" path="res://assets/infobutton.png" id="10_kvuet"]
+[ext_resource type="Texture2D" uid="uid://dmp4ypermd83b" path="res://assets/infobutton_normal.png" id="11_trtic"]
+[ext_resource type="PackedScene" uid="uid://ds7ke0xm21er1" path="res://info.tscn" id="13_kvuet"]
+
+[node name="Game" type="Node2D" unique_id=1209025577]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1273263883]
+script = ExtResource("2_yqjtg")
+
+[node name="Map" type="Sprite2D" parent="." unique_id=893785717]
+texture = ExtResource("1_uwrxv")
+
+[node name="questMarkerController2" type="Node2D" parent="." unique_id=895565449]
+script = ExtResource("7_0tnpc")
+
+[node name="qmPirateFight" parent="questMarkerController2" unique_id=444116460 instance=ExtResource("3_lnu2h")]
+position = Vector2(1573.0001, 350)
+scale = Vector2(0.25, 0.25)
+quest_name = "A New Threat"
+quest_time = "All Year"
+quest_description = "Pirates are capturing ships passing along the edge of the Hon further disrupting trade. They are under the banner of a new Dragon warlord called \"The Azure Tsunami\". The Ox clan navy are planning an assault on one of their flagships and are requesting help from all those who can handle themselves on the open sea."
+quest_reward = "3000 Gold"
+quest_type = "Combat"
+quest_texture = ExtResource("6_gee14")
+
+[node name="qmDogFight" parent="questMarkerController2" unique_id=1602168942 instance=ExtResource("3_lnu2h")]
+position = Vector2(-459.99988, -173)
+scale = Vector2(0.25, 0.25)
+quest_name = "Last Bark"
+quest_time = "Mid-Late Year"
+quest_description = "Cat clan is set on ending the siege of Yalang and destroying the unification that has held the country together. If it falls the country will divide between the factions that still remain and the Cats shall have free passage from the West to move the last of their army to invade the East"
+quest_reward = "Recruitable Major NPC with Pegasus
+Recruitable Major NPC Chao
+Soldier support (Equipment)
+Silver Weapon"
+quest_type = "Combat"
+quest_texture = ExtResource("6_gee14")
+
+[node name="qmMonnkeyCat" parent="questMarkerController2" unique_id=1871616476 instance=ExtResource("3_lnu2h")]
+position = Vector2(861.0001, 192)
+scale = Vector2(0.25, 0.25)
+quest_name = "Jungle Cats"
+quest_time = "Early - Mid Year"
+quest_description = "There are rumours of Cat Clan sighted in Green Mist and on the shores of the Azure Lake. Could Monkey clan be plotting something or are there some rouge factions at play that could threaten the East."
+quest_type = "Skill"
+quest_texture = ExtResource("5_u5sy4")
+
+[node name="qmPoisonFlower" parent="questMarkerController2" unique_id=530653735 instance=ExtResource("3_lnu2h")]
+position = Vector2(89.00001, -145.00002)
+scale = Vector2(0.25, 0.25)
+quest_name = "Poisoned Flower"
+quest_time = "Early Year"
+quest_description = "The Master of the Qingcheng Sect has been assassinated. The evidence is unnatural, leaving no clear culprit. With the current civil unrest in the Primrose province if no culprit is found it will turn into war."
+quest_reward = "1000 Gold
+Recruitable Major NPC of the Earth Banner
+Recruitable Major NPC of the Qingcheng Sect
+Recruitable Major NPC with the Assassin Class"
+quest_type = "Skill"
+quest_texture = ExtResource("5_u5sy4")
+
+[node name="qmSupplyRun" parent="questMarkerController2" unique_id=2008965365 instance=ExtResource("3_lnu2h")]
+position = Vector2(1719, -19.999985)
+scale = Vector2(0.25, 0.25)
+quest_name = "Supply Runner"
+quest_time = "Early Year"
+quest_description = "The Horse Clan needs supplies if they are to hold out against both the Cat and Tiger clan forces until more support can arrive. The Four Winds and Golden Monks have supplies and need help getting them their safely"
+quest_reward = "Mercenary and Monk support (Equipment)
+1000 Gold
+Reputation with Four Winds
+Reputation with Golden Monks
+Reputation with Horse Clan
+Recruitable Major NPC Qi Guardian 
+"
+quest_type = "Skill"
+quest_texture = ExtResource("5_u5sy4")
+
+[node name="qmMagicShow" parent="questMarkerController2" unique_id=633182570 instance=ExtResource("3_lnu2h")]
+position = Vector2(1031, 654)
+scale = Vector2(0.25, 0.25)
+quest_name = "Magic Show"
+quest_time = "Mid Year"
+quest_description = "Dean Kim Ji-Ho of the Soaring Flame Academy has decided to go ahead with the annual showcase of magical research, a festival of magic demonstrating talented mages. Even though whispers say there were warnings as Cat clan agents may infiltrate to recruit"
+quest_reward = "Recruitable Advanced class magic units
+HP Recovery items
+Rank A-S Scrolls"
+quest_type = "RP"
+quest_texture = ExtResource("7_vtaks")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1242474554]
+script = ExtResource("4_iywne")
+
+[node name="questUI" parent="CanvasLayer" unique_id=1473609642 instance=ExtResource("4_lbhrr")]
+visible = false
+
+[node name="infoButton" type="TextureButton" parent="CanvasLayer" unique_id=838607060]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -46.0
+offset_top = 6.0
+offset_right = -6.0
+offset_bottom = 46.0
+grow_horizontal = 0
+texture_normal = ExtResource("9_dinhu")
+texture_pressed = ExtResource("10_kvuet")
+texture_hover = ExtResource("11_trtic")
+
+[node name="Control" parent="CanvasLayer" unique_id=881823081 instance=ExtResource("13_kvuet")]
+visible = false
+
+[connection signal="pressed" from="CanvasLayer/infoButton" to="CanvasLayer" method="_on_info_button_pressed"]
