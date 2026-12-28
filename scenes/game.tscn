@@ -191,7 +191,7 @@ year_mid = true
 [node name="qmSpy" parent="questMarkerController2" unique_id=1533479889 instance=ExtResource("3_lnu2h")]
 position = Vector2(498, 777)
 scale = Vector2(0.25, 0.25)
-quest_name = "Magic Show"
+quest_name = "Spy among Assassins"
 quest_time = "Early Year"
 quest_description = "It is suspected that an official in the major port of Yá Xiǎodǎo is working for the Cat clan. A more subtle approach is needed to learn the truth without causing an incident and discover possible plans of the Cat clan before the official \"disappears\""
 quest_reward = "1000 Gold
