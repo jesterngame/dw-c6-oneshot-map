@@ -138,6 +138,7 @@ quest_texture = ExtResource("7_vtaks")
 year_mid = true
 
 [node name="qmKidnap" parent="questMarkerController2" unique_id=940497849 instance=ExtResource("3_lnu2h")]
+visible = false
 position = Vector2(627, 358)
 scale = Vector2(0.25, 0.25)
 quest_name = "Dark Rituals"
@@ -161,7 +162,8 @@ quest_time = "Early-Mid Year"
 quest_description = "A lone swordswoman wielding a unique Cat clan sword has been wandering the Bamboo and Carnation provinces killing powerful fighters"
 quest_reward = "Additional CP
 Fist Weapons
-Unique Sword"
+Unique Sword
+Unlock Oneshot in Mid Year"
 quest_type = "Combat"
 quest_texture = ExtResource("6_gee14")
 quest_enemies = Array[String](["boss", "sword"])
@@ -185,6 +187,35 @@ quest_type = "RP"
 quest_texture = ExtResource("7_vtaks")
 year_early = true
 year_mid = true
+
+[node name="qmSpy" parent="questMarkerController2" unique_id=1533479889 instance=ExtResource("3_lnu2h")]
+position = Vector2(498, 777)
+scale = Vector2(0.25, 0.25)
+quest_name = "Magic Show"
+quest_time = "Early Year"
+quest_description = "It is suspected that an official in the major port of Yá Xiǎodǎo is working for the Cat clan. A more subtle approach is needed to learn the truth without causing an incident and discover possible plans of the Cat clan before the official \"disappears\""
+quest_reward = "1000 Gold
+Reputation with Rooster Clan
+Reputation with Dragon Clan
+Unlock Oneshot in Mid Year"
+quest_type = "RP"
+quest_texture = ExtResource("7_vtaks")
+quest_additional = Array[String](["precision"])
+year_early = true
+
+[node name="qmCubNap" parent="questMarkerController2" unique_id=1407792861 instance=ExtResource("3_lnu2h")]
+position = Vector2(-262, 765)
+scale = Vector2(0.25, 0.25)
+quest_name = "Lion Cub"
+quest_time = "Early Year"
+quest_description = "To weaken the Tiger clan before they can invade Horse clan a number of parties have their eyes set on an important hostage. The heir to the Yellow Tigers and daughter of the head of Lion Clan mercenary family, Sun Lingxin."
+quest_reward = "3000 Gold
+Reduce difficulty of quests in Horse Clan
+Lion Clan mercenary units (Equipment)"
+quest_type = "Skill"
+quest_texture = ExtResource("5_u5sy4")
+quest_additional = Array[String](["Stealth", "dexterity", "riding"])
+year_early = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1242474554]
 script = ExtResource("4_iywne")
