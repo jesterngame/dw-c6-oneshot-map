@@ -8,11 +8,11 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+#func _process(delta: float) -> void:
+	#pass
 	
-func set_quest_name(name) -> void:
-	$VBoxContainer/HBoxContainer/QuestName.text = name
+func set_quest_name(name_text) -> void:
+	$VBoxContainer/HBoxContainer/QuestName.text = name_text
 	
 func set_new_tags(tagsarray) -> void:
 	if tagsarray.size() > 0:

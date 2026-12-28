@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://dx6xjwwtc6yrt" path="res://assets/quest_combat_2.png" id="4_qjc5n"]
 [ext_resource type="Texture2D" uid="uid://b1i0nqg81t614" path="res://assets/exitbutton.png" id="4_vi5j5"]
 [ext_resource type="Texture2D" uid="uid://c5t6m4qjpx7vk" path="res://assets/exitbutton_normal.png" id="5_lvtn7"]
+[ext_resource type="PackedScene" uid="uid://dneyjykyuormx" path="res://tag.tscn" id="6_vi5j5"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3rpuc"]
 content_margin_left = 10.0
@@ -17,9 +18,10 @@ content_margin_bottom = 0.0
 
 [node name="Control" type="Control" unique_id=881823081]
 layout_mode = 3
-anchors_preset = 15
+anchor_left = 0.66
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = -0.32000732
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_apbm5")
@@ -134,6 +136,54 @@ layout_mode = 2
 size_flags_vertical = 3
 theme_override_font_sizes/normal_font_size = 16
 text = "This oneshot will largely focus on combat"
+scroll_active = false
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer" unique_id=558378270]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ControlTag" parent="VBoxContainer/HBoxContainer4" unique_id=939555867 instance=ExtResource("6_vi5j5")]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-9, 10)
+offset_transform_scale = Vector2(0.82, 0.82)
+labelText = "Example"
+
+[node name="QuestName" type="RichTextLabel" parent="VBoxContainer/HBoxContainer4" unique_id=77996402]
+custom_minimum_size = Vector2(300, 0)
+custom_maximum_size = Vector2(-1, 50)
+propagate_maximum_size = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 16
+text = "This oneshot will have checks using this Skill/Attribute"
+scroll_active = false
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer" unique_id=803207785]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="ControlTag3" parent="VBoxContainer/HBoxContainer5" unique_id=1703341614 instance=ExtResource("6_vi5j5")]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-9, 10)
+offset_transform_scale = Vector2(0.82, 0.82)
+labelText = "Example"
+
+[node name="QuestName" type="RichTextLabel" parent="VBoxContainer/HBoxContainer5" unique_id=1691391096]
+custom_minimum_size = Vector2(300, 0)
+custom_maximum_size = Vector2(-1, 50)
+propagate_maximum_size = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 16
+text = "This oneshot will have enemy units with this weapon, element or trait"
 scroll_active = false
 
 [node name="Label3" type="Label" parent="VBoxContainer" unique_id=1308552580]
