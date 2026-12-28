@@ -1,5 +1,6 @@
 extends Control
 
+var tag_scene = load("res://tag.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -12,6 +13,37 @@ func _process(delta: float) -> void:
 	
 func set_quest_name(name) -> void:
 	$VBoxContainer/HBoxContainer/QuestName.text = name
+	
+func set_new_tags(tagsarray) -> void:
+	if tagsarray.size() > 0:
+		$VBoxContainer/HBoxATagsScenes.show()
+	else:
+		$VBoxContainer/HBoxATagsScenes.hide()
+		
+	if $VBoxContainer/HBoxATagsScenes.get_child_count() > 0:
+		for child in $VBoxContainer/HBoxATagsScenes.get_children():
+			child.queue_free()
+		
+	for tag in tagsarray:
+		var new_tag = tag_scene.instantiate()
+		new_tag.set_taglabel(tag)
+		$VBoxContainer/HBoxATagsScenes.add_child(new_tag)
+
+func set_new_units(tagsarray) -> void:
+	if tagsarray.size() > 0:
+		$VBoxContainer/HBoxATagsUnits.show()
+	else:
+		$VBoxContainer/HBoxATagsUnits.hide()
+		
+	if $VBoxContainer/HBoxATagsUnits.get_child_count() > 0:
+		for child in $VBoxContainer/HBoxATagsUnits.get_children():
+			child.queue_free()
+		
+	for tag in tagsarray:
+		var new_tag = tag_scene.instantiate()
+		new_tag.set_taglabel(tag)
+		new_tag.set_taggray()
+		$VBoxContainer/HBoxATagsUnits.add_child(new_tag)
 
 func set_quest_description(desc) -> void:
 	$VBoxContainer/QuestDescription.text = desc

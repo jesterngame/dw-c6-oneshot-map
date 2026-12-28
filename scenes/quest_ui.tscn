@@ -68,9 +68,10 @@ custom_maximum_size = Vector2(-1, 50)
 propagate_maximum_size = true
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/normal_font_size = 28
 text = "Quest Name"
 scroll_active = false
+vertical_alignment = 1
 
 [node name="HBoxATags" type="HBoxContainer" parent="VBoxContainer" unique_id=1049547280]
 custom_minimum_size = Vector2(0, 20)
@@ -102,6 +103,26 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
 texture = ExtResource("6_csepl")
+
+[node name="HBoxATagsScenes" type="HBoxContainer" parent="VBoxContainer" unique_id=112211910]
+visible = false
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(12, 0)
+theme_override_constants/separation = 5
+alignment = 1
+
+[node name="HBoxATagsUnits" type="HBoxContainer" parent="VBoxContainer" unique_id=1353001222]
+visible = false
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(12, 0)
+theme_override_constants/separation = 5
+alignment = 1
 
 [node name="HBoxTags" type="HBoxContainer" parent="VBoxContainer" unique_id=742856029]
 custom_minimum_size = Vector2(0, 20)

@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://dneyjykyuormx"]
+
+[ext_resource type="Texture2D" uid="uid://c4jpgwlmfufql" path="res://assets/tag-blank.png" id="1_mrv60"]
+[ext_resource type="Script" uid="uid://cmox34pi77cdk" path="res://tag.gd" id="1_xw6p6"]
+[ext_resource type="FontFile" uid="uid://d3uar6hmm3xn6" path="res://assets/fonts/DejaVuSans.ttf" id="3_c2fck"]
+[ext_resource type="FontFile" uid="uid://xev5vik8cv3s" path="res://assets/fonts/DejaVuSans-Bold.ttf" id="3_c2rna"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xw6p6"]
+
+[node name="ControlTag" type="Control" unique_id=939555867]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_right = -1080.0
+offset_bottom = -627.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xw6p6")
+
+[node name="TagLabel3" type="Label" parent="." unique_id=665038059]
+visible = false
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -13.5
+offset_right = 67.0
+offset_bottom = 9.5
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+label_settings = SubResource("LabelSettings_xw6p6")
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=92041803]
+layout_mode = 1
+offset_right = 134.0
+offset_bottom = 38.0
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("1_mrv60")
+
+[node name="TagLabel" type="RichTextLabel" parent="." unique_id=1122401165]
+layout_mode = 0
+offset_right = 74.0
+offset_bottom = 22.0
+mouse_force_pass_scroll_events = false
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("3_c2fck")
+theme_override_fonts/bold_font = ExtResource("3_c2rna")
+theme_override_font_sizes/normal_font_size = 8
+theme_override_font_sizes/bold_font_size = 9
+bbcode_enabled = true
+text = "Example"
+horizontal_alignment = 1
+vertical_alignment = 1

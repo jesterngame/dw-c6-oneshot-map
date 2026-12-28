@@ -13,6 +13,8 @@ func _input(event):
 				$"../CanvasLayer/questUI".set_quest_reward(qmarker.quest_reward)
 				$"../CanvasLayer/questUI".set_quest_time(qmarker.quest_time)
 				$"../CanvasLayer/questUI".set_tag(qmarker.quest_type)
+				$"../CanvasLayer/questUI".set_new_tags(qmarker.quest_additional)
+				$"../CanvasLayer/questUI".set_new_units(qmarker.quest_enemies)
 				
 
 func ray_cast_check_for_marker():

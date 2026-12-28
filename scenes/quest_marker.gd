@@ -7,6 +7,11 @@ extends Node2D
 @export var quest_type: String
 @export var quest_texture: Texture2D
 @onready var sprite = $questMakerImage
+@export var quest_additional: Array[String] = []
+@export var quest_enemies: Array[String] = []
+@export var year_early: bool
+@export var year_mid: bool
+@export var year_late: bool
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -24,3 +29,4 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 #func _process(delta: float) -> void:
 	#pass
+	

@@ -11,7 +11,10 @@
 [ext_resource type="Texture2D" uid="uid://b6y2axcafs0oj" path="res://assets/quest_rp_2.png" id="7_vtaks"]
 [ext_resource type="Texture2D" uid="uid://cdu7wr7pyneut" path="res://assets/infobutton_clicked.png" id="9_dinhu"]
 [ext_resource type="Texture2D" uid="uid://barcdiwkxu521" path="res://assets/infobutton.png" id="10_kvuet"]
+[ext_resource type="Texture2D" uid="uid://cwlu3glxc3h7y" path="res://assets/btn-year-early-t.png" id="10_trtic"]
+[ext_resource type="Texture2D" uid="uid://cipot2d7kab6v" path="res://assets/btn-year-mid-t.png" id="11_ca42v"]
 [ext_resource type="Texture2D" uid="uid://dmp4ypermd83b" path="res://assets/infobutton_normal.png" id="11_trtic"]
+[ext_resource type="Texture2D" uid="uid://1o4qtvrww1lq" path="res://assets/btn-year-late-t.png" id="12_rysoc"]
 [ext_resource type="PackedScene" uid="uid://ds7ke0xm21er1" path="res://info.tscn" id="13_kvuet"]
 
 [node name="Game" type="Node2D" unique_id=1209025577]
@@ -34,8 +37,29 @@ quest_description = "Pirates are capturing ships passing along the edge of the H
 quest_reward = "3000 Gold"
 quest_type = "Combat"
 quest_texture = ExtResource("6_gee14")
+quest_additional = Array[String](["strength", "Athletics"])
+quest_enemies = Array[String](["dragon", "axe", "sword"])
+year_early = true
+year_mid = true
+year_late = true
 
-[node name="qmDogFight" parent="questMarkerController2" unique_id=1602168942 instance=ExtResource("3_lnu2h")]
+[node name="qmMonsoon" parent="questMarkerController2" unique_id=1602168942 instance=ExtResource("3_lnu2h")]
+position = Vector2(1179, -195)
+scale = Vector2(0.25, 0.25)
+quest_name = "Undead Downpour"
+quest_time = "Mid Year"
+quest_description = "A massive monsoon has hit the South East and with it undead have begun to rise and attack towns and villages. The fallen heroes of the last great war have risen to join their ranks and threaten to even push back the army and monks unless stopped."
+quest_reward = "Monk support (Equipment)
+Silver Weapon
+Elemental Resistance Charm (Equipment)
+Recruitable Minor NPCs Monk, Adventurer"
+quest_type = "Combat"
+quest_texture = ExtResource("6_gee14")
+quest_additional = Array[String](["Resolve"])
+quest_enemies = Array[String](["Monster", "Lances", "Earth"])
+year_mid = true
+
+[node name="qmDogFight" parent="questMarkerController2" unique_id=1438219841 instance=ExtResource("3_lnu2h")]
 position = Vector2(-459.99988, -173)
 scale = Vector2(0.25, 0.25)
 quest_name = "Last Bark"
@@ -47,15 +71,24 @@ Soldier support (Equipment)
 Silver Weapon"
 quest_type = "Combat"
 quest_texture = ExtResource("6_gee14")
+quest_enemies = Array[String](["dragon", "armoured", "divine"])
+year_mid = true
+year_late = true
 
 [node name="qmMonnkeyCat" parent="questMarkerController2" unique_id=1871616476 instance=ExtResource("3_lnu2h")]
 position = Vector2(861.0001, 192)
 scale = Vector2(0.25, 0.25)
 quest_name = "Jungle Cats"
-quest_time = "Early - Mid Year"
+quest_time = "Early-Mid Year"
 quest_description = "There are rumours of Cat Clan sighted in Green Mist and on the shores of the Azure Lake. Could Monkey clan be plotting something or are there some rouge factions at play that could threaten the East."
+quest_reward = "Recruitable Major NPC Armoured Unit
+Resistance Equipment
+Defence Equipment"
 quest_type = "Skill"
 quest_texture = ExtResource("5_u5sy4")
+quest_additional = Array[String](["stealth", "perception"])
+year_early = true
+year_mid = true
 
 [node name="qmPoisonFlower" parent="questMarkerController2" unique_id=530653735 instance=ExtResource("3_lnu2h")]
 position = Vector2(89.00001, -145.00002)
@@ -69,13 +102,15 @@ Recruitable Major NPC of the Qingcheng Sect
 Recruitable Major NPC with the Assassin Class"
 quest_type = "Skill"
 quest_texture = ExtResource("5_u5sy4")
+quest_additional = Array[String](["PERCEPTION", "knowledge", "charm", "dexterity"])
+year_early = true
 
 [node name="qmSupplyRun" parent="questMarkerController2" unique_id=2008965365 instance=ExtResource("3_lnu2h")]
 position = Vector2(1719, -19.999985)
 scale = Vector2(0.25, 0.25)
 quest_name = "Supply Runner"
 quest_time = "Early Year"
-quest_description = "The Horse Clan needs supplies if they are to hold out against both the Cat and Tiger clan forces until more support can arrive. The Four Winds and Golden Monks have supplies and need help getting them their safely"
+quest_description = "The Horse Clan needs supplies if they are to hold out against both the Cat and Tiger clan forces until more support can arrive. The Four Winds and Golden Monks have supplies and need help getting them there safely"
 quest_reward = "Mercenary and Monk support (Equipment)
 1000 Gold
 Reputation with Four Winds
@@ -85,6 +120,9 @@ Recruitable Major NPC Qi Guardian
 "
 quest_type = "Skill"
 quest_texture = ExtResource("5_u5sy4")
+quest_additional = Array[String](["Strength", "knowledge", "Magic"])
+quest_enemies = Array[String](["monster", "dragon"])
+year_early = true
 
 [node name="qmMagicShow" parent="questMarkerController2" unique_id=633182570 instance=ExtResource("3_lnu2h")]
 position = Vector2(1031, 654)
@@ -97,6 +135,56 @@ HP Recovery items
 Rank A-S Scrolls"
 quest_type = "RP"
 quest_texture = ExtResource("7_vtaks")
+year_mid = true
+
+[node name="qmKidnap" parent="questMarkerController2" unique_id=940497849 instance=ExtResource("3_lnu2h")]
+position = Vector2(627, 358)
+scale = Vector2(0.25, 0.25)
+quest_name = "Dark Rituals"
+quest_time = "Early-Mid Year"
+quest_description = "People have been going missing and the most recent victim is the daughter of a Rooster clan minister. Could it just be bandits or is there something more sinister at play as rumours of cultists have been on the rise. "
+quest_reward = "3000 Gold
+Attribute raising consumable
+Recruitable Minor NPCs Priest, Hero"
+quest_type = "Skill"
+quest_texture = ExtResource("5_u5sy4")
+quest_additional = Array[String](["Resolve", "Charm", "Magic Res"])
+quest_enemies = Array[String](["Scrolls", "Bows", "Axes"])
+year_early = true
+year_mid = true
+
+[node name="qmPassion" parent="questMarkerController2" unique_id=1247853424 instance=ExtResource("3_lnu2h")]
+position = Vector2(-175, -130)
+scale = Vector2(0.25, 0.25)
+quest_name = "Deadly Passion"
+quest_time = "Early-Mid Year"
+quest_description = "A lone swordswoman wielding a unique Cat clan sword has been wandering the Bamboo and Carnation provinces killing powerful fighters"
+quest_reward = "Additional CP
+Fist Weapons
+Unique Sword"
+quest_type = "Combat"
+quest_texture = ExtResource("6_gee14")
+quest_enemies = Array[String](["boss", "sword"])
+year_early = true
+year_mid = true
+
+[node name="qmFallFromGrace" parent="questMarkerController2" unique_id=1240961132 instance=ExtResource("3_lnu2h")]
+position = Vector2(688, -231)
+scale = Vector2(0.25, 0.25)
+quest_name = "Fall from grace"
+quest_time = "Early-Mid Year"
+quest_description = "A Divine Snow Leopard in the mountains has started attacking travels and other Divine. It has been corrupted by an unknown force and while the locals wish for it to be cleansed the Golden Monks are ready to destroy it to protect the mountain. The locals need help to cure the Divine and talk down the Golden Monks while the Golden Monks need help convincing the locals and dealing with the Divine
+"
+quest_reward = "Blessing (Stat boost)
+HP Recovery items (Consumable)
+Divine weakening items (Consumable)
+Reputation with Golden Monks
+Reputation with Goat Clan
+Reputation with Rabbit Clan"
+quest_type = "RP"
+quest_texture = ExtResource("7_vtaks")
+year_early = true
+year_mid = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1242474554]
 script = ExtResource("4_iywne")
@@ -105,14 +193,10 @@ script = ExtResource("4_iywne")
 visible = false
 
 [node name="infoButton" type="TextureButton" parent="CanvasLayer" unique_id=838607060]
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -46.0
-offset_top = 6.0
-offset_right = -6.0
-offset_bottom = 46.0
-grow_horizontal = 0
+offset_left = 1109.0
+offset_top = 5.0
+offset_right = 1147.0
+offset_bottom = 45.0
 texture_normal = ExtResource("9_dinhu")
 texture_pressed = ExtResource("10_kvuet")
 texture_hover = ExtResource("11_trtic")
@@ -120,4 +204,42 @@ texture_hover = ExtResource("11_trtic")
 [node name="Control" parent="CanvasLayer" unique_id=881823081 instance=ExtResource("13_kvuet")]
 visible = false
 
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer" unique_id=439429664]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -183.57
+offset_right = 220.43323
+offset_bottom = 38.0
+grow_horizontal = 2
+scale = Vector2(0.91, 0.91)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 1
+alignment = 2
+
+[node name="yearEarly" type="TextureButton" parent="CanvasLayer/HBoxContainer" unique_id=1851594184]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.805, 0.805)
+texture_normal = ExtResource("10_trtic")
+stretch_mode = 0
+
+[node name="yearMid" type="TextureButton" parent="CanvasLayer/HBoxContainer" unique_id=2004103292]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.805, 0.805)
+texture_normal = ExtResource("11_ca42v")
+
+[node name="yearLate" type="TextureButton" parent="CanvasLayer/HBoxContainer" unique_id=458865485]
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.805, 0.805)
+texture_normal = ExtResource("12_rysoc")
+
 [connection signal="pressed" from="CanvasLayer/infoButton" to="CanvasLayer" method="_on_info_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/yearEarly" to="CanvasLayer" method="_on_year_early_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/yearMid" to="CanvasLayer" method="_on_year_mid_pressed"]
+[connection signal="pressed" from="CanvasLayer/HBoxContainer/yearLate" to="CanvasLayer" method="_on_year_late_pressed"]
