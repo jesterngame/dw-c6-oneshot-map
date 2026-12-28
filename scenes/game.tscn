@@ -193,10 +193,14 @@ script = ExtResource("4_iywne")
 visible = false
 
 [node name="infoButton" type="TextureButton" parent="CanvasLayer" unique_id=838607060]
-offset_left = 1109.0
-offset_top = 5.0
-offset_right = 1147.0
-offset_bottom = 45.0
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -38.0
+offset_bottom = 40.0
+grow_horizontal = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-5, 5)
 texture_normal = ExtResource("9_dinhu")
 texture_pressed = ExtResource("10_kvuet")
 texture_hover = ExtResource("11_trtic")
