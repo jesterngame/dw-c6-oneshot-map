@@ -138,7 +138,6 @@ quest_texture = ExtResource("7_vtaks")
 year_mid = true
 
 [node name="qmKidnap" parent="questMarkerController2" unique_id=940497849 instance=ExtResource("3_lnu2h")]
-visible = false
 position = Vector2(627, 358)
 scale = Vector2(0.25, 0.25)
 quest_name = "Dark Rituals"
